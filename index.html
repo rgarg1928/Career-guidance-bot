@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Career Guidance Bot</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+  <link rel="shortcut icon" href="assets/usericon.png" type="image/x-icon">
+</head>
+<body>
+    <div class="container">
+        <div class="chat-header">
+            <div class="header-content">
+                <img src="./assets/chat-bot-icon.webp" alt="Bot" class="bot-avatar">
+                <div>
+                    <h1>Career Guidance Bot</h1>
+                    <p class="status"><i class="fas fa-circle"></i> Online</p>
+                </div>
+            </div>
+            <button class="restart-btn" id="restart-btn" aria-label="Restart conversation">
+                <i class="fas fa-sync-alt"></i> <span class="restart-text">Restart</span>
+            </button>
+        </div>
+        
+        <div class="chat-container">
+            <div id="chat-box" class="chat-box"></div>
+            <div id="typing-indicator" class="typing-indicator">
+                <img src="./assets/Responding_thumb.webp" alt="Typing...">
+                <span>Bot is typing...</span>
+            </div>
+            <div class="input-area">
+                <input type="text" id="user-input" placeholder="Type your answer..." autocomplete="off" aria-label="Type your message">
+                <button id="mic-btn" class="mic-btn" aria-label="Voice input"><i class="fas fa-microphone"></i></button>
+                <button id="send-btn" aria-label="Send message"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
